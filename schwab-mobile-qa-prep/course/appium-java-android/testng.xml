@@ -2,6 +2,7 @@
 <suite name="Appium Android Lab" verbose="1">
     <test name="ApiDemos smoke">
         <classes>
+            <class name="com.prep.mobile.tests.LaunchAppTest"/>
             <class name="com.prep.mobile.tests.ViewsNavigationTest"/>
             <class name="com.prep.mobile.tests.ScrollToElementTest"/>
         </classes>

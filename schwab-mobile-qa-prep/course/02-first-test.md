@@ -1,5 +1,7 @@
 # Day 3: First Java Appium test
 
+**Prefer the Round 1 lesson path:** [`rounds/round-1-appium-java-basics/`](rounds/round-1-appium-java-basics/) — run `LaunchAppTest` first, then come back here for the fuller navigation test.
+
 ## 1) Open the sample project
 
 Path:

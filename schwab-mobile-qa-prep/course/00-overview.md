@@ -1,6 +1,15 @@
 # Mini-course overview — Appium + Java on Windows (5 days)
 
-Goal: enough **real hands-on** that you can honestly say you’ve built and run Appium Java tests on Android, and explain framework choices in Round 2.
+Goal: enough **real hands-on** that you can honestly say you’ve built and run Appium Java tests on Android, and explain framework choices in interview Round 2.
+
+## Course rounds (preferred path)
+
+Start here for a clear module sequence:
+
+→ **[`rounds/README.md`](rounds/README.md)**  
+→ **Round 1:** [`rounds/round-1-appium-java-basics/`](rounds/round-1-appium-java-basics/) — what Appium is, why Java, architecture, `LaunchAppTest`
+
+Day-by-day install notes below still apply; Round 1 points at them when you need Windows setup detail.
 
 ## Reality check (your laptop)
 

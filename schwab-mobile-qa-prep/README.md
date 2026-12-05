@@ -31,10 +31,10 @@ Personal prep pack for the **QA Automation Engineer (Appium + Java, mobile)** ro
 ## Recommended order
 
 1. Read **honest gap strategy** once (15 min).
-2. Start **Day 1–2 setup** on your Windows laptop (course).
-3. Do **Voice Round 1** (behavioral) with me on a Cursor voice call.
-4. Finish Days 3–4 of the course; then **Voice Round 2** (technical).
-5. Day 5 framework notes; then **Voice Round 3** (manager / scenarios).
+2. Start **Course Round 1** — [`course/rounds/round-1-appium-java-basics/`](course/rounds/round-1-appium-java-basics/) (Appium basics + `LaunchAppTest`). Use [`course/01-windows-setup.md`](course/01-windows-setup.md) if tools are not installed.
+3. Do **Voice interview Round 1** (behavioral) with me on a Cursor voice call.
+4. Finish course Rounds 2–3 / Days 3–5; then **Voice interview Round 2** (technical).
+5. **Voice interview Round 3** (manager / scenarios).
 
 ## Start a voice mock
 
